@@ -17,7 +17,7 @@ words. Don't delete or change the question lines.
 
 ## Q1. Before you fixed it, `withTax(200)` printed 220 in the Console, but the test still said it gave back `undefined`. Why? What is the difference between `return` and `console.log`?
 
-Your answer:console.log() only displays text on the screen for us to see, so it does not send any data back out of the function (the function defaults to returning undefined).return actually hands the calculated result (220) back to the code or test that called the function.
+Your answer:console.log() only displays text on the screen, so it does not send any data back out of the function (that is why it returns undefined). While return actually hands the calculated result (220) back to the code or test that called the function.
 
 ## Q2. Why did `addPoints` crash with `const`, and why does `let` fix it? For your three B1 variables, why is `cupsSold` a `let` but `shopName` a `const`?
 
